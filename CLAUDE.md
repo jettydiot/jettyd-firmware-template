@@ -27,7 +27,7 @@ connected device autonomously (Tom, 2026-07-07).
 
 ## Merge policy
 
-- HIL PASS + no partition/secret changes → auto-merge per standard pipeline policy.
+- HIL PASS + no partition/secret changes → no special hold. There is no automated merge pipeline any more; merge when Tom asks.
 - Partition table, OTA, or credential-handling changes → hold for Tom.
 
 ## Quality Gates
