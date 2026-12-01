@@ -284,61 +284,19 @@
 
 <main>
   <div>
-    <h1>Flash your <span>ESP32-C3</span></h1>
+    <h1>Browser flashing is <span>not available yet</span></h1>
     <p class="subtitle">
-      No toolchain required. One click installs the jettyd firmware and starts
-      Wi-Fi provisioning — all from your browser.
+      There are no published firmware binaries to install, and the firmware does not
+      yet support Wi-Fi setup from the browser. Build and flash with ESP-IDF instead.
     </p>
   </div>
 
   <div class="card">
-    <h2>Before you start</h2>
+    <h2>What to do today</h2>
     <ul class="checklist">
-      <li>Use <strong>Google Chrome</strong> or <strong>Microsoft Edge</strong> (WebSerial is not supported in Firefox or Safari)</li>
-      <li>Connect your ESP32-C3 to your computer with a <strong>data-capable USB cable</strong> (not a charge-only cable)</li>
-      <li>Close any serial monitors or other programs that may be using the port</li>
-      <li>Have your <a href="https://app.jettyd.com/signup" target="_blank" rel="noopener">jettyd fleet token</a> ready for provisioning</li>
+      <li>Follow the <a href="https://github.com/jettydiot/jettyd-firmware-template/blob/main/QUICKSTART.md" target="_blank" rel="noopener">QuickStart</a> to build the template with ESP-IDF and flash it over USB</li>
+      <li>This page will offer one-click flashing once release binaries are published</li>
     </ul>
-  </div>
-
-  <div class="flash-section">
-    <div class="chip-badge">ESP32-C3 · jettyd firmware</div>
-
-    <esp-web-install-button manifest="./manifest.json">
-      <button slot="activate">Connect &amp; Flash</button>
-    </esp-web-install-button>
-
-    <p class="browser-note">
-      Requires a browser with <a href="https://caniuse.com/web-serial" target="_blank" rel="noopener">WebSerial API</a> support.
-      If the button does not appear, check that you are using Chrome or Edge.
-    </p>
-  </div>
-
-  <div class="card">
-    <h2>After flashing</h2>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">1</div>
-        <div class="step-body">
-          <strong>Wi-Fi provisioning</strong>
-          <p>The device will prompt you to enter your network credentials via the Improv Wi-Fi dialog that appears automatically after flashing.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">2</div>
-        <div class="step-body">
-          <strong>Enter your fleet token</strong>
-          <p>Once online, the device calls home. Paste your <code>ft_…</code> token from <a href="https://app.jettyd.com" target="_blank" rel="noopener" style="color:var(--color-teal-lt);text-decoration:none;">app.jettyd.com</a> when prompted.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">3</div>
-        <div class="step-body">
-          <strong>Device appears online</strong>
-          <p>Head to <a href="https://app.jettyd.com" target="_blank" rel="noopener" style="color:var(--color-teal-lt);text-decoration:none;">app.jettyd.com → Devices</a> — your device should appear within a few seconds.</p>
-        </div>
-      </div>
-    </div>
   </div>
 
   <p class="docs-link">
@@ -353,6 +311,5 @@
   <a href="https://github.com/jettydiot/jettyd-firmware-template/issues" target="_blank" rel="noopener">Report an issue</a>
 </footer>
 
-<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
 </body>
 </html>

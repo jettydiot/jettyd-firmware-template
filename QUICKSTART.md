@@ -4,19 +4,11 @@ Connect an ESP32 device to [jettyd.com](https://jettyd.com) in under 10 minutes.
 
 ---
 
-## Option A — Browser flasher (recommended, no toolchain needed)
-
-Flash jettyd firmware onto an **ESP32-C3** directly from your browser — no ESP-IDF install, no command line.
-
-👉 **[flash.jettyd.com](https://flash.jettyd.com)** — one click, then follow the Wi-Fi provisioning prompts.
-
-Step-by-step instructions: **[FLASH.md](./FLASH.md)**
-
-> Use Option B below if you need a different chip target (ESP32-S3, ESP32-C6), custom drivers, or a full developer environment.
+> **Browser flashing is not available yet.** There are no published firmware binaries and the firmware does not yet support Wi-Fi setup from the browser, so [flash.jettyd.com](https://flash.jettyd.com) cannot install anything. Build with ESP-IDF as described below.
 
 ---
 
-## Option B — ESP-IDF (full developer workflow)
+## Build with ESP-IDF
 
 ### Prerequisites
 
